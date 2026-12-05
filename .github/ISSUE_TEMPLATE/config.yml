@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private support (purchases, licences, private projects)
+    url: mailto:support@ruvau.com
+    about: Email support for anything you don't want public. Issues here are visible to everyone.
+  - name: BoolLikeAFool on ruvau.com
+    url: https://ruvau.com
+    about: Buy, download and read the documentation.
