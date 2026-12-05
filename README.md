@@ -11,7 +11,7 @@ A good report says:
 
 - what you did, step by step;
 - what you expected, and what happened instead;
-- your BoolLikeAFool version (Help > About) and your operating system.
+- your BoolLikeAFool version and your operating system (Report a problem fills these in).
 
 A small project file (.blaf) that shows the problem helps most. Attach it only if you are happy for it to be public.
 
